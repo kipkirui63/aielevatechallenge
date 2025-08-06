@@ -1,0 +1,12 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+.env.env
+ecosystem.config.cjs
+replit.md
+.env
+ecosystem.config.cjs
+replit.md
